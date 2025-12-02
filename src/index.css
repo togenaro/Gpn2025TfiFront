@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+    --color-matsa-blue: #003366;
+    --color-matsa-blue-light: #004c99;
+    --color-matsa-blue-soft: #e6f0ff;
+    --color-matsa-gray-bg: #f3f4f6;
+    --color-matsa-gray-border: #e5e7eb;
+    --color-matsa-success: #10b981;
+    --color-matsa-danger: #ef4444;
+
+    --shadow-matsa: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+@layer base {
+    body {
+        @apply bg-matsa-gray-bg text-gray-800 font-sans;
+    }
+}
+
+@layer components {
+    .matsa-page {
+        @apply min-h-screen flex flex-col items-center py-6 px-3 bg-matsa-gray-bg;
+    }
+
+    .matsa-shell {
+        @apply w-full h-full flex flex-col;
+    }
+
+    .matsa-panel {
+        @apply bg-white rounded-[18px] shadow-matsa p-4 flex-1;
+    }
+
+    .matsa-logo {
+        @apply font-extrabold text-[28px] text-matsa-blue tracking-wide;
+    }
+
+    .matsa-nav-btn {
+        @apply rounded-full border border-matsa-gray-border bg-white text-gray-700 text-[13px] px-4 py-1.5 cursor-pointer transition-colors hover:bg-matsa-blue-soft;
+    }
+}

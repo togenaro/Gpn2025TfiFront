@@ -1,0 +1,31 @@
+[
+    {
+        "username": "admin",
+        "password": "admin",
+        "role": "Admin"
+    },
+    {
+        "username": "12345678",
+        "password": "1234",
+        "role": "Patient",
+        "patientId": "d3b07384-d9a1-4d3b-92b8-123456789001"
+    },
+    {
+        "username": "87654321",
+        "password": "1234",
+        "role": "Patient",
+        "patientId": "d3b07384-d9a1-4d3b-92b8-123456789002"
+    },
+    {
+        "username": "11223344",
+        "password": "1234",
+        "role": "Patient",
+        "patientId": "d3b07384-d9a1-4d3b-92b8-123456789003"
+    },
+    {
+        "username": "44030752",
+        "password": "1234",
+        "role": "Patient",
+        "patientId": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0"
+    }
+]
